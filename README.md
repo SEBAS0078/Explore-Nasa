@@ -41,14 +41,14 @@ The following **optional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='\public\Video Walkthrough.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 GIF created with LICECAP
 
 
 ## Notes
 
-I struggle to manage the dynamic state for banned attributes (center, photographer, date) and updating the UI correctly when items were added or removed. I also ran into issues with mapping over arrays, and ensuring images were responsive and viewable(not too big or small)using CSS.After working on this assignment I feel I improve my skills in React state management, and working with external APIs.
+I struggled to manage the dynamic state for banned attributes (center, photographer, date) and updating the UI correctly when items were added or removed. I also ran into issues with mapping over arrays, and ensuring images were responsive and viewable(not too big or small)using CSS.After working on this assignment I feel I improve my skills in React state management, and working with external APIs.
 
 ## License
 
